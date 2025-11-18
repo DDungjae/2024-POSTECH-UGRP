@@ -5,7 +5,7 @@ _A POSTECH UGRP Project_
 This repository contains the implementation and experimental results of the POSTECH UGRP project **“Traffic Signal Optimization Using Large Language Models (LLMs) with Prompt Engineering and Multi-Modal Features.”**  
 The project explores whether LLMs — traditionally used for text generation — can be applied to **real-world optimization tasks**, specifically **traffic signal scheduling**.
 
-By integrating **TextGrad**, **SUMO simulation**, and **GPT-4o mini**, our system iteratively improves traffic signal phases to reduce congestion at a real intersection in Pohang, South Korea.
+By integrating **TextGrad**, **SUMO simulation**, and **GPT-4o mini**, our system iteratively improves traffic signal phases to reduce congestion at a real intersection in Busan, South Korea.
 
 
 ---
